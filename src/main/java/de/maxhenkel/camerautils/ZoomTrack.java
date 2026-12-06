@@ -18,7 +18,7 @@ public class ZoomTrack {
     }
 
     public float getCurrentFOV() {
-        float perc = Mth.clamp((float) time / (float) totalTime, 0F, 1F);
+        float perc = Math.clamp((float) time / (float) totalTime, 0F, 1F);
         return Mth.lerp(perc, from, to);
     }
 
